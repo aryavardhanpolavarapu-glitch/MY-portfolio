@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="ues.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#herosection">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#aboutme">About me</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#Skillstag">Skills</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#projects">projects</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="#contactsection">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<section id="herosection">
+  <div class="herocontent">
+  <div>
+    <img class="passphoto"src="photo.jpeg" alt="photo" width="200px" height="200px">
+  </div>
+  <p>
+    Hi, I'm 
+    <br>
+    <span>Aryavardhan</span>
+  </p>
+  <p>I'm a 
+    <br>
+    <span>webdeveloper</span>
+  </p>
+  <div class="buton">
+  <a href="Aryavardhan resume.pdf" download>
+     <button id="switch">Resume</button>
+  </a>
+  <button id="switch" onclick="window.open('https://github.com/aryavardhanpolavarapu-glitch', '_blank')">Github</button>
+  <button id="switch" onclick="window.open('https://www.linkedin.com/in/arya-vardhan-polavarapu-44065436a/', '_blank')">LinkedIn</button>
+ </div>
+  </div>
+</section>
+<section id="aboutme">
+  <div class="aboutP1">
+    <img src="photo.jpeg" class="pss" alt="passportsizephoto" height="200px" width="200px">
+  </div>
+  <div class="aboutP2">
+    <h1 class="P1">About Me</h1>
+    <p class="P2">I am Aryavardhan, a passionate web developer with experience in creating responsive and user-friendly websites.
+      Currently,Iam pursuing B.tech final year and I am focused on enhancing my skills in front-end and back-end development.
+  </div>
+
+</section>
+<section id="Skillstag" class="mt-5">
+    <h1 class="heading">skills</h1>
+  <div class="skillsdiv">
+    <div class="p1">
+      <h4>Basic</h4>
+    </div>
+    <div class="p2">
+      <ul class="skillslist">
+        <li>MySQL</li>
+        <li>GitHub</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="skillsdiv">
+    <div class="p1">
+      <h4>Intermediate</h4>
+    </div>
+    <div class="p2">
+      <ul class="skillslist">
+        <li>Python</li>
+        <li>React.Js</li>
+        <li>Node.Js</li>
+        <li>Javascript</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="skillsdiv">
+    <div class="p1">
+      <h4>Advanced</h4>
+    </div>
+    <div class="p2">
+      <ul class="skillslist">
+        <li>Html</li>
+        <li>Css</li>
+        <li>Bootstrap</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section id="projects">
+  <h1 class="heading m-auto">Projects</h1>
+  <div class="project ">
+    <div class="pp1">
+      <img src="./pweather.jpeg" alt="" width="300px" class="projectig">
+    </div>
+    <div class="pp2">
+       <h3>Live Weather tracker</h3>
+    <p>In that project, I built a real-time weather application using HTML, CSS, and JavaScript,Bootstarp. 
+     </p>
+    <div class="projectbutton">
+      <button onclick="window.open('https://github.com/aryavardhanpolavarapu-glitch', '_blank')" class="btn btn-sm github">Github</button>
+      <button onclick="window.open('https://github.com/aryavardhanpolavarapu-glitch/Weather-tracker-API.git/', '_blank')" class="btn btn-sm demo">Demo</button> 
+    </div>
+  </div>
+  </div>
+
+   <div class="project ">
+    <div class="pp2">
+       <h3>Vaccum Cleaner and Obstacle Avoidance</h3>
+    <p>In this project, I built a vaccum cleaner and obstacle avoidance robot using Arduino IDE, IR sensors, and motors. The robot is designed to navigate and clean a designated area while avoiding obstacles in its path.
+     </p>
+     </div>
+      <div class="pp1">
+      <img src="./vaccum.jpeg" alt="" width="300px" class="projectig">
+    </div>
+  </div>
+
+  <div class="project ">
+    <div class="pp1">
+      <img src="./alcohol.jpeg" alt="" width="300px" class="projectig">
+    </div>
+    <div class="pp2">
+       <h3>Alcohol sensing and Engine Blocking system</h3>
+    <p>In this project,I built an alcohol sensing and engine blocking system using Arduino IDE,alcoholsensors,and relays. This system is designed to detect the presence of alcohol in a driver's breath and prevent the engine.
+     </p>
+
+</section>
+<section id="contactsection" class="mt-5">
+  <h1 class="heading m-auto">Contact me</h1>
+  <div>
+    <div class="contactone">
+      <p>E-mail :-</p>
+      <p>aryavardhanpolavarapu@gmail.com</p>
+    </div>
+  </div>
+  <div>
+    <div class="contacttwo">
+      <p>LinkedIn :-</p>
+      <p>Aryavardhan polavarapu</p>
+    </div>
+  </div>
+  <div>
+    <div class="contactthree">
+      <p>Phone :-</p>
+      <p>+91 6303917979</p>
+    </div>
+  </div>
+  
+</section>
+<footer id="myfoot">
+  All rights are reserved
+</footer>
+ <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+  </body>
+</html>

@@ -1,0 +1,226 @@
+.container-fluid{
+    background-color: #1c55920f;
+}
+#herosection{
+    height:85vh;
+    background-color: #F8F5E9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.heading{
+    text-decoration:underline;
+    display:flex;
+    justify-content:center;
+}
+#switch{
+    background-color:#10879f;
+    border-radius: 7px;
+    margin-left:5px;
+}
+p{
+    margin:0px;
+    margin-left:10px;
+}
+body{
+    background-color:rgba(203, 191, 227, 0.873);
+    font-family:"comfortaa",sans-serif;
+}
+.passphoto{
+    border-radius:50%;
+    margin-top: 20px;
+    height: 150px;
+    width: 150px;
+    border:5px solid white;
+}
+.pss{
+    border-radius:35px;
+    margin-bottom:10px;
+    margin-left:10px;
+}
+.herocontent{
+    width:fit-content;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+.head{
+    text-decoration:underline;
+    padding:5px;
+     display:flex;
+    justify-content:center; 
+}
+#aboutme{
+    display:flex;
+    justify-content:space-between;
+    margin-top: 20px;
+}
+.P1{
+    text-decoration:underline;
+}
+.P1,.P2{
+    margin-left:50%;
+    margin-left:30%;
+}
+.P2{
+    width:50%;
+}
+#Skillstag{
+    width:85%;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+.skillsdiv{
+      box-shadow:0px 0px 4px rgba(0,0,0,0.25);
+      border-radius: 10px;
+      display:flex;
+      min-height:100px;
+}
+.skillslist{
+    display:flex;
+    list-style-type:none;
+    gap:40px
+}
+.p1{
+    width:25%;
+    background-color: #F8F5E9;
+    border-radius: 15px;
+    text-align:center;
+}
+.p2{
+    width:75%;
+}
+.project{
+    width:85%;
+    display:flex;
+    border: 1px solid black;
+    margin:auto;
+    padding:10px;
+    box-shadow:4px 4px 4px rgba(0,0,0,0.25);
+    border-radius: 10px;
+}
+.github{
+    background-color: black;
+    color: white;
+    padding:3px 15px;
+
+}
+.projectbutton{
+    margin-left:20px;
+}
+.demo{
+    background-color:black;
+    color: white;
+    padding:3px 15px;
+}
+.project .pp1 img{
+    border-radius: 10px;
+}
+.pp1{
+    width:50%;
+    text-align:center;
+}
+.pp2{
+    width:50%;
+}
+#projects{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+#contactsection{
+    border:1px solid black;
+    width:85%;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+.contactone{
+    background-color: #F8F5E9;
+    width:50%;
+    color:black;
+    border-radius: 10px;
+}
+#myfoot{
+    background-color:black;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:20px;
+}
+.contactthree{
+    width:50%;
+    border-radius: 10px;
+    background-color: rgb(221, 221, 27)
+}
+.contacttwo{
+    width:50%;
+    color:white;
+    background-color:#0177B4;
+    border-radius: 10px;
+}
+
+
+@media only screen and max-width: 768px {
+    .navbar {
+        width: 100%;
+    }
+    #aboutme{
+        flex-direction: column;
+        border: 1px black solid;
+    }
+    .aboutP1,
+    .aboutP2{
+        width:100%;
+    }
+    .aboutP1{
+        text-align:center;
+    }
+    .aboutP1 img{
+        border-radius:10px;
+    }
+    .aaboutP2{
+        margin-top: 15px;
+        text-align:left;
+        padding:10px;
+    }
+    .skillsdiv{
+        flex-direction: column;
+    }
+    .skillsdiv .p1{
+        width: 100%;
+        background:#F8F5E9;
+        text-align:center;
+        font-size:25px;
+        font-weight:700;
+    }
+    .skillsdiv .p2{
+        width:100%;
+        font-size:23px;
+        flex-wrap: wrap;
+    }
+    .skillslist{
+        width:100%;
+        flex-wrap:wrap;
+        margin-top:25px;
+    }
+    .project .pp1 img{
+    border-radius: 10px;
+}
+.project{
+    width:85%;
+    display:flex;
+    flex-direction: column;
+    border: 1px solid black;
+    margin:auto;
+    padding:10px;
+    box-shadow:4px 4px 4px rgba(0,0,0,0.25);
+    border-radius: 10px;
+}
+.projectbutton{
+    margin-left:20px;
+}
+}
